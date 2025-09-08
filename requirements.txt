@@ -1,0 +1,9 @@
+streamlit
+streamlit-webrtc
+pymongo
+bcrypt
+ultralytics
+opencv-python-headless
+av
+Pillow
+numpy
